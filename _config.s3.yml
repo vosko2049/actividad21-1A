@@ -1,0 +1,4 @@
+# Configuración solo para el bucket S3 del ejercicio 1B.
+# Uso: bundle exec jekyll build --config _config.yml,_config.s3.yml
+baseurl: ""
+url: "http://iaw-actividad21-1b-perez-bosco.s3-website-us-east-1.amazonaws.com"
