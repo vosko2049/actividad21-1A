@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#1f3a5f"/>
+  <circle cx="200" cy="160" r="75" fill="#ffffff"/>
+  <rect x="95" y="260" width="210" height="90" rx="45" fill="#ffffff"/>
+  <text x="200" y="385" font-family="sans-serif" font-size="28" fill="#ffffff" text-anchor="middle">Bosco Pérez</text>
+</svg>
